@@ -85,7 +85,7 @@ You'll notice that it includes files like `build/`, which means "exclude the ent
 In general, the rule of thumb is that the repository should contain everything it takes to build the app and run it, but as little as possible to achieve that goal.
 
 But the reason I'm saying this is because we're probably going to have application secrets that we're going to use!
-**Remember not to commit or push any of these (for example: database password)!**
+**Remember not to commit or push any of these (e.g. passwords)!**
 
 
 
