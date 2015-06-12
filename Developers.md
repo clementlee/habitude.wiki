@@ -88,6 +88,9 @@ But the reason I'm saying this is because we're probably going to have applicati
 **Remember not to commit or push any of these (e.g. passwords)!**
 
 
+# So what now?
+You guys are going to be mostly on your own to figure things out -- I'm always here if you have questions, but remember that I'm not particularly experienced in this front.
+Whenever you have a problem, you're likely going to have to resort to Google, StackOverflow, or other open-sourced GitHub code to figure out how to solve it.
 
 
 
